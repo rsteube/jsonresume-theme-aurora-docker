@@ -1,0 +1,11 @@
+{{define "skill"}}{{if .Categories}}<section class="skill">
+  <h3 class="section-header">Skills</h3>
+  <ul class="skill-category-list">
+    {{range .Categories}}{{if .Skills}}
+    <li class="skill-category-item">
+      <h4 class="skill-category-title"># {{.Category}}</h4>
+      {{template "skill-list" .}}
+    </li>
+    {{end}}{{end}}
+  </ul>
+</section>{{end}}{{end}}

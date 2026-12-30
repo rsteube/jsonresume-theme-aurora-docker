@@ -737,3 +737,5 @@ FodyWeavers.xsd
 # End of https://www.toptal.com/developers/gitignore/api/linux,windows,macos,notepadpp,visualstudio,eclipse,intellij+all,node,yarn
 public
 dist
+resume-server
+jsonresume-theme-aurora-docker

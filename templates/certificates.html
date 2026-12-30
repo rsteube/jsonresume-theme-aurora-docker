@@ -1,0 +1,16 @@
+{{define "certificates"}}{{if .Certificates}}<section class="certificates">
+  <h3 class="section-header">Certificates</h3>
+  <ul class="certificate-list">
+    {{range .Certificates}}
+    <li class="certificate-item">
+      <a class="title" href="{{.URL}}">
+        {{.Name}}
+      </a>
+      <div class="detail-row">
+        <span class="issued-by">Issued by: <strong>{{.Issuer}}</strong></span>
+        <span class="year"><strong>{{date .Date "Jan 2006"}}</strong></span>
+      </div>
+    </li>
+    {{end}}
+  </ul>
+</section>{{end}}{{end}}

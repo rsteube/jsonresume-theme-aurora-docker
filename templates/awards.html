@@ -1,0 +1,8 @@
+{{define "awards"}}{{if .Awards}}<section class="awards">
+  <h3 class="section-header">Awards &amp; Recognitions</h3>
+  <ul>
+    {{range .Awards}}
+    <li>{{.Summary}}</li>
+    {{end}}
+  </ul>
+</section>{{end}}{{end}}

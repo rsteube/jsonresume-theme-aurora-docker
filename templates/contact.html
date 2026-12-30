@@ -1,0 +1,22 @@
+{{define "contact"}}<summary class="contacts">
+  <h3 class="section-header">Contact &amp; Profiles</h3>
+  <ul>
+    <li>
+      <i class="icon" data-feather="mail"></i>
+      <a href="mailto:{{.Basics.Email}}" target="__blank">{{.Basics.Email}}</a>
+    </li>
+    <li>
+      <i class="icon" data-feather="globe"></i>
+      <a href="{{.Basics.Website}}" target="__blank">{{.Basics.Website}}</a>
+    </li>
+    {{range .Basics.Profiles}}
+    <li>
+      <i class="icon" data-feather="{{.Network}}"></i>
+      <a href="{{.URL}}" target="__blank">{{.Network}}/{{.Username}}</a>
+    </li>
+    {{end}}
+  </ul>
+</summary>
+<div class="qr-code">
+  <img src="/qrcode.svg" width="120" height="120">
+</div>{{end}}

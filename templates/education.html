@@ -1,0 +1,12 @@
+{{define "education"}}{{if .Education}}<section class="education">
+  <h3 class="section-header">Education</h3>
+  <ul class="education-list">
+    {{range .Education}}
+    <li class="education-item">
+      <h4 class="title">{{.StudyType}} {{.Area}}</h4>
+      <p class="institution">{{.Institution}}</p>
+      <p class="duration"><span>{{date .StartDate "2006"}}</span> - <span>{{date .EndDate "2006"}}</span></p>
+    </li>
+    {{end}}
+  </ul>
+</section>{{end}}{{end}}

@@ -1,0 +1,19 @@
+{{define "work-experience"}}{{if .Work}}<section class="work-experience">
+  <h3 class="section-header">Work Experience<span class="sub-title">Total Experience: {{.TotalExperience}}</span></h3>
+  <ul class="experience-list">
+    {{range .Work}}
+    <li class="experience-item">
+      <p class="title">{{.Position}}</p>
+      <div class="detail-row">
+        <a class="company" href="{{.Website}}"><strong>{{.Company}}</strong></a>
+        <span class="year"><strong>{{date .StartDate "Jan 2006"}} - {{if .EndDate}}{{date .EndDate "Jan 2006"}}{{else}}present{{end}}</strong></span>
+      </div>
+      <ul class="description">
+        {{range .Highlights}}
+        <li>{{.}}</li>
+        {{end}}
+      </ul>
+    </li>
+    {{end}}
+  </ul>
+</section>{{end}}{{end}}

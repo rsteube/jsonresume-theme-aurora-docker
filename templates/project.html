@@ -1,0 +1,16 @@
+{{define "project"}}<li class="project-item">
+  <h4 class="title">{{.Name}}</h4>
+  {{range .Roles}}
+  <p class="role">{{.}}</p>
+  {{end}}
+  <p class="description">{{.Description}}</p>
+  {{if .Website}}
+  <p><strong>Link: </strong> <a class="website" href="{{.Website}}">{{.Website}}</a></p>
+  {{end}}
+  <ul class="tech-tags">
+    <li><strong>Technology Used:</strong></li>
+    {{range .Keywords}}
+    <li class="badge">{{.}}</li>
+    {{end}}
+  </ul>
+</li>{{end}}
